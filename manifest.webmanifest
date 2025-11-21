@@ -1,0 +1,29 @@
+{
+  "name": "Alfa+ • ODS 4",
+  "short_name": "Alfa+",
+  "start_url": "/PWA/",
+  "scope": "/PWA/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6200ee",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMwAAADMAQAAAABn7+7bAAAACXBIWXMAAAsSAAALEgHS3X78AAAAH0lEQVR4nO3BMQEAAAgDINc/9B2hJQAAAAAAAAAAAAAAAAAAADwGxR8AAUo4pTQAAAAASUVORK5CYII=",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIABAAAAAB8hN1dAAAACXBIWXMAAAsSAAALEgHS3X78AAAAH0lEQVR4nO3BMQEAAAgDINc/9B2hJQAAAAAAAAAAAAAAAAAAADwGxR8AAUo4pTQAAAAASUVORK5CYII=",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

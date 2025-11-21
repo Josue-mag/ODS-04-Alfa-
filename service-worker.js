@@ -1,0 +1,5 @@
+const CACHE="alfa-plus-v50";
+const ASSETS=["/PWA/","/PWA/index.html","/PWA/styles.css","/PWA/styles.css?v=35","/PWA/app.js","/PWA/app.js?v=31","/PWA/offline.html","/PWA/manifest.webmanifest","/PWA/icons/icon.svg","https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css","https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/webfonts/fa-brands-400.woff2"];
+self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)))});
+self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k))))).then(()=>self.clients.claim())})
+self.addEventListener("fetch",e=>{const req=e.request;if(req.mode==="navigate"){e.respondWith(fetch(req).catch(()=>caches.match("/PWA/index.html")));return}e.respondWith(caches.match(req).then(c=>c||fetch(req).then(r=>{const copy=r.clone();caches.open(CACHE).then(cache=>cache.put(req,copy));return r})))})

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#6200ee">
+<title>Alfa+ • ODS 4</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="stylesheet" href="./styles.css?v=35">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<header class="topbar" role="banner">
+<h1 class="app-title"><a href="#home" aria-label="Ir para início">Alfa+</a></h1>
+<div class="page-actions">
+<button id="installBtn" class="btn" aria-label="Instalar aplicativo" hidden>Instalar</button>
+</div>
+<nav class="nav" role="navigation" aria-label="Navegação principal">
+<ul class="nav-links">
+<li><a href="#sobre">Sobre nós</a></li>
+<li><a href="#contato">Contato</a></li>
+</ul>
+<button id="themeBtn" class="btn outline" aria-label="Alternar tema">Modo escuro</button>
+<button id="accessBtn" class="btn outline" aria-label="Abrir menu de acessibilidade" aria-controls="accessSidebar" aria-expanded="false">Acessibilidade</button>
+<button id="hamburger" class="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu" type="button">☰</button>
+</nav>
+</header>
+<div id="mobileMenu" class="mobile-menu" role="menu" hidden>
+<a href="#sobre" role="menuitem">Sobre nós</a>
+<a href="#contato" role="menuitem">Contato</a>
+</div>
+<aside id="accessSidebar" class="sidebar" role="complementary" aria-label="Menu de acessibilidade" aria-hidden="true" tabindex="-1">
+  <h2 class="sidebar-title">Acessibilidade</h2>
+  <div class="sidebar-section">
+    <h3>Tamanho do texto</h3>
+    <div class="toolbar">
+      <button id="fsSmall" class="btn outline" aria-label="Texto pequeno">Pequeno</button>
+      <button id="fsNormal" class="btn" aria-label="Texto normal">Normal</button>
+      <button id="fsLarge" class="btn outline" aria-label="Texto grande">Grande</button>
+    </div>
+  </div>
+  <div class="sidebar-section">
+    <h3>Navegação</h3>
+    <div class="toolbar">
+      <button id="goHome" class="btn outline">Início</button>
+      <button id="goSobre" class="btn outline">Sobre</button>
+      <button id="goContato" class="btn outline">Contato</button>
+      <button id="goArtigos" class="btn outline">Textos</button>
+      <button id="goExercicios" class="btn outline">Exercícios</button>
+    </div>
+  </div>
+  <div class="sidebar-actions">
+    <button id="closeSidebar" class="btn outline large" aria-label="Fechar menu de acessibilidade">Fechar</button>
+  </div>
+</aside>
+<div id="sidebarOverlay" class="overlay" hidden></div>
+<main id="app" role="main" tabindex="-1"></main>
+<footer class="site-footer" role="contentinfo" aria-label="Rodapé">
+  <div class="footer-inner">
+    <div class="footer-brand">Alfa+ • ODS 4</div>
+    <nav class="footer-links" aria-label="Links do rodapé">
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a href="#artigos">Textos</a>
+    </nav>
+    <div class="footer-social">
+      <a href="https://twitter.com/alfaplus" class="social-icon" title="X/Twitter"><i class="fa-brands fa-twitter"></i></a>
+      <a href="https://linkedin.com/company/alfaplus" class="social-icon" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      <a href="https://instagram.com/alfaplus" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+  <div class="footer-copy">© Alfa+ 2025</div>
+</footer>
+<footer class="statusbar" role="contentinfo">
+<span id="netStatus">Verificando conexão…</span>
+</footer>
+<script src="./app.js?v=31"></script>
+</body>
+</html>
